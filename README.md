@@ -114,7 +114,7 @@ Sorted alphabetically into sub-categories.
 ### Literature
 - [ALMA](https://github.com/costantinoai/alma-library-manager): A free, open-source, self-hosted academic library manager (Docker-based, so the same image runs on any Docker-compatible OS/device; requires Docker installed). Monitor sources like authors and journals to surface new papers in a unified feed, curate a personal library, and use embedding-based Discovery to suggest relevant work beyond what you explicitly track. Currently in alpha, locally tested and actively maintained.
 - [ARXIV TLDR](https://arxivtldr.org): Plain-language summaries of new arXiv papers (one-line "too long, didn't read" (TLDR), key contributions, why it matters), a weekly digest, and a free Chrome extension that shows the TLDR on arXiv abstract pages. Core summaries are free; a paid tier adds Q&A over a paper's full text.
-- [CITATIONGRAPH](https://citationgraph.org): Generation and visualization of large citation graphs from a list DOIs.
+- [CITATION GRAPH](https://citationgraph.org): Generation and visualization of large citation graphs from a list DOIs.
 - [CODA](https://cooperationdatabank.org/): Use Coda, a machine-readable history of cooperation research, to search, select and visualize studies for on-demand meta-analysis.
 - [CONNECTED PAPERS](https://www.connectedpapers.com/): To explore connections between published papers (e.g., for a literature review), use Connected Papers. This is also nice to see the reach of your own research! It is a "unique, visual tool to help researchers and applied scientists find and explore papers relevant to their field of work".
 - [CONSENSUS](https://consensus.app/): A search engine that uses AI to extract and summarize findings from scientific work.
@@ -126,6 +126,7 @@ Sorted alphabetically into sub-categories.
 - [LITERATURE TRACKER](https://scribehow.com/shared/How_to_create_a_literature_tracker_in_Airtable__Fo0LgLIfR76M3BcazOR9-g?utm_campaign=thoughtsofaphd&utm_source=twitter&utm_medium=organic): Have a look at this useful tutorial to keep your literature organized.
 - [LITMAPS](https://www.litmaps.co/): An all-rounder tool for visual research navigation, citation network search, and team synchronization.
 - [ONHAND](https://useonhand.com): Free, open-source Chrome extension that answers questions about the paper or webpage you're reading and highlights the passages it used.
+- [PAPER LINEAGE](https://paperlineage.org): Search a topic for a reading path (where to start, landmark papers, newest work), see what any paper built on and which later papers built on it, put 2 to 8 papers on one map to see where their lines of research meet, and check a reference list for retracted papers and references that cannot be found. Useful for every field.
 - [PDF ANNOTATIONS](https://pdfannotations.com/): Extract highlights, underlines, notes, comments, and other annotations from PDFs and export them to Markdown, TXT, CSV, Excel, JSON, Obsidian, or Notion. PDFs are processed locally in the browser.
 - [RESEARCH RABBIT](https://www.researchrabbit.ai/): Use Research Rabbit to find both germinal and future works from a single (or multiple) works.
 - [SCHOLARCY](https://www.scholarcy.com/): Want an AI to summarize literature for you? Wait no more, Scholarcy comes to the rescue.
