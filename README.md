@@ -246,6 +246,7 @@ Sorted alphabetically into sub-categories.
 - [ACRONYMIFY](https://acronymify.com/): If you need a cool and catchy acronym for your paper, project, etc. check out Acronymify.
 - [ACRONYM GENERATOR](https://acronymgenerator.top/): Generate catchy acronyms and backronyms for papers, projects, and research groups.
 - [APA-STYLE WORD DOCUMENT](https://twitter.com/NicolasFNL/status/1357048003027230726?s=20): Thanks to [Nicolás F. Narvaez Linares](https://twitter.com/NicolasFNL) for telling me about the readymade APA-style word document option, where you can directly initialize the right formatting in Word.
+- [BIBBY](https://trybibby.com): AI LaTeX editor for researchers. Find and cite sources, write with an AI co-author, get AI paper review, and collaborate in real time. Free to start.
 - [LEADERSHIP LAB](https://youtu.be/vtIzMaLkCaM): If you want to know how to write effectively, watch this video.
 - [LIST OF ACRONYMS MAKER](https://listofacronyms.com/): Don't waste time collating a list or table of abbreviations manually. This tool does it for you.
 - [OLEAFLY](https://oleafly.com): Free, open-source desktop app for writing papers and theses in LaTeX, Typst or Markdown. It comes with its own LaTeX engine (no TeX install needed), live PDF preview, journal and thesis templates, and Zotero citations. Works offline on macOS, Windows and Linux.
