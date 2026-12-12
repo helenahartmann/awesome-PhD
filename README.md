@@ -112,6 +112,7 @@ Sorted alphabetically into sub-categories.
 - Use Windows key + Shift + S to take a cropped screenshot
 
 ### Literature
+- [ALFRED SCHOLAR](https://www.alfredscholar.com/): Web-based research workspace for PhD students and academics to ask uploaded PDF/Word/Markdown papers questions with source citations, run eight research agents (including systematic literature review, matrix, gap finder, and viva prep), and draft manuscripts in a live LaTeX editor with checked references. Free tier includes 200 credits/month.
 - [ALMA](https://github.com/costantinoai/alma-library-manager): A free, open-source, self-hosted academic library manager (Docker-based, so the same image runs on any Docker-compatible OS/device; requires Docker installed). Monitor sources like authors and journals to surface new papers in a unified feed, curate a personal library, and use embedding-based Discovery to suggest relevant work beyond what you explicitly track. Currently in alpha, locally tested and actively maintained.
 - [ARXIV TLDR](https://arxivtldr.org): Plain-language summaries of new arXiv papers (one-line "too long, didn't read" (TLDR), key contributions, why it matters), a weekly digest, and a free Chrome extension that shows the TLDR on arXiv abstract pages. Core summaries are free; a paid tier adds Q&A over a paper's full text.
 - [CITATION GRAPH](https://citationgraph.org): Generation and visualization of large citation graphs from a list DOIs.
