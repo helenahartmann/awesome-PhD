@@ -240,6 +240,7 @@ Sorted alphabetically into sub-categories.
 - [GGPLOT TRICKS](https://twitter.com/data_question/status/1496130684729303045?s=20): Some tricks from the R people to level up your ggplot game.
 - [MIRO](https://miro.com/): You can use Miro for creating visual presentations of anything, and most of all, for collaboration with others! The possibilities are endless.
 - [PHYLOPIC](https://www.phylopic.org/): An open database of freely usable silhouettes of life forms.
+- [PNG FIGURE RESOLUTION CHECK](https://kit.chcbz.net/tools/png-physical-placement-size-review/): Check the effective horizontal resolution of a PNG figure at the final journal column width in millimetres, without uploading the file.
 - [R VISUALIZATION](https://wilkelab.org/SDS375/syllabus.html): This is a great syllabus about visualizing data in R, held by [Claus Wilke](https://github.com/clauswilke).
 - [MAKE YOUR OWN SCATTERPLOT](https://drawdata.xyz/): This handy tool allows you to draw in scatterplot points and download a CSV file with the coordinates.
 - [R GRAPH GALLERY](https://r-graph-gallery.com/): A collection of charts made with the R programming language.
