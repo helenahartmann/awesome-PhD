@@ -1,4 +1,4 @@
-(_Please delete/replace the italic text with your information._)
+(_All PRs not using this template will be closed immediately. Please delete/replace the italic text with your information and fill out all fields. Only complete submissions will be considered._)
 
 **1. Name of the resource**  
 _What is your resource called?_
@@ -23,3 +23,6 @@ _Just put an 'x' in one of the boxes below, the one where your suggested resourc
 
 **6. Does the tool or very similar tools already exist in the list?**  
 _If there are similar tools, please argue why yours is still valuable to be included and how it distinguishes itself from the other existing tools._
+
+**7. Do you have any conflicts of interest?**
+_Are you, for example, the creator, administrator, or maintainer of the tool? Are you getting paid to advertise the tool? Please disclose anything else you deem relevant here._
