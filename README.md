@@ -88,6 +88,7 @@ Sorted alphabetically into sub-categories.
 - [RESEARCH DATA MANAGEMENT WEEKLY](https://rdmweekly.substack.com/): A free weekly newsletter providing research data management resources.
   
 ### Design
+- [OPICALC SAMPLE SIZE CALCULATOR](https://www.opicalc.com/research/tools/sample-size-calculator): A free browser calculator for planning clinical studies, with means, proportions, allocation and attrition options.
 - [SAMPLE SIZE JUSTIFICATION](https://psyarxiv.com/9d3yf/): If you need help justifying your sample size, use this [Shiny app](https://shiny.ieis.tue.nl/sample_size_justification/) from [Daniel Lakens](https://daniellakens.blogspot.com/).
 
 ### Events
