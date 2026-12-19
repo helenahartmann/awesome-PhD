@@ -231,6 +231,7 @@ Sorted alphabetically into sub-categories.
 - [COLOR ORACLE](https://colororacle.org/index.html): A piece of software that helps you tell whether your plot or slide is accessible to folk with different colour vision impairments.
 - [COLOR PICKER](https://imagecolorpicker.com/): Upload an image and pick the hex code of any color in the image.
 - [DATA FIGURE STUDIO](https://www.gofigure.online): Free browser tool for assembling plots, images and PDF pages into journal-width multi-panel figures with A/B/C panel labels, exporting PNG, SVG, PDF, TIFF or PPTX at up to 1200 DPI, with no login and no watermark.
+- [FIGLINT](https://github.com/openscifig/figlint): Open-source MIT CLI and zero-upload browser checker for scientific graphical abstracts against verified publisher rules (Elsevier, MDPI, IEEE, ACS, RSC Advances).
 - [FIGPAD](https://figpad.ai/): An AI workspace for creating scientific figures from prompts, sketches, or reference images, with editable SVG/PPTX export for papers and slides.
 - [FLATICON](https://www.flaticon.com/): Flaticon has a huge amount of free stickers and icons, ready to download and use.
 - [FONT AWESOME](https://fontawesome.com/v5.15/icons?d=gallery&p=2&m=free): Font Awesome has loads of free icons to choose from to use in presentations, posters, etc.
