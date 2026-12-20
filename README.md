@@ -131,6 +131,7 @@ Sorted alphabetically into sub-categories.
 - [PDF ANNOTATIONS](https://pdfannotations.com/): Extract highlights, underlines, notes, comments, and other annotations from PDFs and export them to Markdown, TXT, CSV, Excel, JSON, Obsidian, or Notion. PDFs are processed locally in the browser.
 - [RESEARCH RABBIT](https://www.researchrabbit.ai/): Use Research Rabbit to find both germinal and future works from a single (or multiple) works.
 - [SCHOLARCY](https://www.scholarcy.com/): Want an AI to summarize literature for you? Wait no more, Scholarcy comes to the rescue.
+- [SCIENCE ECOSYSTEM](https://scienceecosystem.org/): A free, open-source ecosystem for science built on OpenAlex that connects papers, authors, journals and topics with their data, code and citing sentences, together with a reference library, PDF reader and research tools.
 - [SCITE](https://scite.ai/): A platform for evaluating scientific articles via smart citations, which allows users to assess how a publication has been cited.
 - [SEABOAT](https://www.seaboat.io/): This app helps you organize your evaluation of a empirical research, focusing on threats to validity. Read the corresponding paper [here](https://psyarxiv.com/fc8v3).
 - [SEMANTIC SCHOLAR](https://www.semanticscholar.org/): A free, AI-powered research tool to find scientific literature.
