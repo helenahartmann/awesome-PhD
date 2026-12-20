@@ -127,6 +127,7 @@ Sorted alphabetically into sub-categories.
 - [LITMAPS](https://www.litmaps.co/): An all-rounder tool for visual research navigation, citation network search, and team synchronization.
 - [MEDRESEARCH AI](https://medresearch-ai.org): A free AI-assisted research platform for literature discovery, evidence synthesis, PRISMA-oriented review workflows, and scientific writing. AI-generated outputs should be independently verified.
 - [ONHAND](https://useonhand.com): Free, open-source Chrome extension that answers questions about the paper or webpage you're reading and highlights the passages it used.
+- [OPENALEX](https://openalex.org/): A free and open catalog of the global research system, with data on works, authors, institutions, sources and concepts, searchable via a web interface and API.
 - [PAPER LINEAGE](https://paperlineage.org): Search a topic for a reading path (where to start, landmark papers, newest work), see what any paper built on and which later papers built on it, put 2 to 8 papers on one map to see where their lines of research meet, and check a reference list for retracted papers and references that cannot be found. Useful for every field.
 - [PDF ANNOTATIONS](https://pdfannotations.com/): Extract highlights, underlines, notes, comments, and other annotations from PDFs and export them to Markdown, TXT, CSV, Excel, JSON, Obsidian, or Notion. PDFs are processed locally in the browser.
 - [RESEARCH RABBIT](https://www.researchrabbit.ai/): Use Research Rabbit to find both germinal and future works from a single (or multiple) works.
