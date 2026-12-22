@@ -9,8 +9,11 @@ _A clear and concise description of the suggested resource in 1-3 sentences._
 **3. How is the resource relevant for academics or scholars?**  
 _Description of the target audience. Please refrain from adding general tools that are great for everybody._
 
-**4. What makes the tool awesome? Is it tried-and-tested?**  
-_Please highlight the benefits of the tool. Also tell me if you're a researcher and have tried it out yourself or if you have testimonials from researchers who are happily using the tool. Finally, include information on how long the tool already exists._
+**4. What makes the tool awesome?**
+_Please highlight the benefits of the tool._
+
+**5. Is it truly tried-and-tested?**  
+_Tell me if you're a researcher and have tried it out yourself or if you have testimonials from researchers who are happily using the tool. Finally, include information on how long the tool already exists. I do not include tools that have recently launched._
 
 **5. Is the tool free so that people who don't have the financial resources may also use it?**  
 _There has to be a fully free tier and not just a free try-out or teaser. Tools without sign-up are preferred and this is not a list advertising paid products._
