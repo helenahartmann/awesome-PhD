@@ -198,6 +198,7 @@ Sorted alphabetically into sub-categories.
 - [SCIREV](https://scirev.org/): If you want to know how long the review process for a specific journal is, or people's experience with publishing there, check SciRev.
 - [SHERPA ROMEO](https://v2.sherpa.ac.uk/romeo/): If you are not sure whether you are allowed to upload a preprint prior to journal submission.
 - [UNPAYWALL](https://unpaywall.org/): As an alternative to SciHub, consider Unpaywall.
+- [PDF REDACTION & METADATA LEAK CHECKER](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/): Free, MIT-licensed zero-upload browser checker to verify anonymized PDFs (e.g., double-blind peer-review manuscripts or redacted IRB documents) do not still leak author metadata, incremental-save history, or text hidden under black-box overlays.
 
 ### References
 - [BIBTEX](http://www.bibtex.org/): Bibliography & reference generator that works quite well with Rmd/Papaja.
