@@ -267,5 +267,6 @@ Sorted alphabetically into sub-categories.
 ---
 
 ## Special thanks for contributions to this list
+- [Joel Rebello](https://github.com/joelrebel) for the initial idea to make this an awesome list on Github and helping me set up the PR template.
 - [Lei Zhang](https://github.com/lei-zhang/)
 - [#AcademicTwitter](https://twitter.com/search?q=%23AcademicTwitter&src=typeahead_click)
