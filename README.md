@@ -8,7 +8,7 @@ This repository is aimed to be a living, constantly developing resource where ev
 
 <!-- MarkdownTOC depth=4 -->
 
-- [Other (awesome) lists on this topic](#other-awesome-lists-on-this-topic)
+- [Other (awesome) resources on this topic](#other-awesome-resources-on-this-topic)
 - [List of resources](#list-of-resources)
     - [Analysis](#analysis)
     - [Career](#career)
