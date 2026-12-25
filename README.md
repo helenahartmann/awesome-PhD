@@ -215,6 +215,7 @@ Sorted alphabetically into sub-categories.
 - [PREREGISTRATION TEMPLATES](https://osf.io/zg78t): A list of available preregistration templates.
 - [PYSCH-DS](https://psych-ds.github.io/): A community data standard and technical specification that provides a systematic approach to organizing scientific datasets.
 - [WORKFLOW](https://www.youtube.com/watch?v=fwZqVvHaA0M): Make your whole workflow more reproducible with this great and free 2-hour workshop.
+- [ZTXEXP](https://github.com/ztxtech/ztxexp): Run Python experiment grids locally, save each run's parameters, status and metrics, and rerun only configurations that have not succeeded.
 
 ### Stimuli
 - [EMBODY/EMFACE](https://www.psychologie.uni-freiburg.de/abteilungen/psychobio/tests): This is a 2022 published tool to measure how good people can recognize emotions in the body or face.
