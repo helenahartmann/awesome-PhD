@@ -62,6 +62,7 @@ Sorted alphabetically into sub-categories.
 
 ### Career
 - [EDU PATH HUB](https://edupathhub.online/): Nine free data-driven tools for college applicants and students — from college finder to citation generator.
+-  [FULLY FUNDED SCHOLARSHIP DEADLINES](https://insurab.com/scholarship-deadlines-calendar/): A free calendar of fully funded scholarship deadlines by month.
 - [JOB INTERVIEW](https://twitter.com/birchlse/status/1491006458993209352?s=20&t=9Zfcge_IfN5hzMf7Dt9Pxw): Jonathan Birch gives some helpful tips on how to navigate tenure-track job talks.
 - [PHD COMPETENCE MODEL](https://phdcompetencemodel.nl/): This is "a self-assessment tool to help PhD candidates more efficiently direct their time towards improving skills areas that are most needed for their own personal career development."
 - [PHD FIND](https://www.phdfind.com/en/): Free-to-browse PhD listings with filters for country, research area, funding type, and application deadline. Project pages link to the original recruitment notices.
