@@ -62,7 +62,7 @@ Sorted alphabetically into sub-categories.
 
 ### Career
 - [EDU PATH HUB](https://edupathhub.online/): Nine free data-driven tools for college applicants and students — from college finder to citation generator.
-- [IVORY TOWER](https://ivory.live/share/phd-hub): Free academic opportunities aggregator indexing 125,000+ live PhD positions, postdocs, faculty roles, research grants, scholarships, conferences, and Calls for Papers from official institutional sources (EU Funding & Tenders, MUR, NSF, Nature, Science, INSPIRE-HEP). Public directories can be browsed without sign-up; viewing full application links requires a free account (no paid tiers).
+- [IVORY TOWER](https://ivory.live/share/phd-hub): Free academic opportunities aggregator indexing 125,000+ live PhD positions, postdocs, faculty roles, research grants, scholarships, conferences, and Calls for Papers from official institutional sources.
 - [JOB INTERVIEW](https://twitter.com/birchlse/status/1491006458993209352?s=20&t=9Zfcge_IfN5hzMf7Dt9Pxw): Jonathan Birch gives some helpful tips on how to navigate tenure-track job talks.
 - [PHD COMPETENCE MODEL](https://phdcompetencemodel.nl/): This is "a self-assessment tool to help PhD candidates more efficiently direct their time towards improving skills areas that are most needed for their own personal career development."
 - [PHD FIND](https://www.phdfind.com/en/): Free-to-browse PhD listings with filters for country, research area, funding type, and application deadline. Project pages link to the original recruitment notices.
