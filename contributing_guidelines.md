@@ -11,3 +11,5 @@ Before you submit a contribution via a pull request, please read the following g
 7) Each entry should roughly follow the same format: ```[TITLE OF RESOURCE](Link to resource): Short description of what the resource is and does.```
 9) Check your spelling before submitting the pull request!
 10) Read the guide [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) on how to do a pull request.
+
+You've made it all the way to the end? Send your PR and also submit the resource in my other tool, [ARIADNE](https://igor-biodgps.github.io/ARIADNE/graph/graph.html)!
