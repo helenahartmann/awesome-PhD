@@ -70,6 +70,7 @@ Sorted alphabetically into sub-categories.
 - [PROFSCOUT DIRECTORY](https://profscout.com/professors/directory): A free directory of professors listed by field and country (US, UK, Canada, Germany, Australia), with verified faculty marked and a recent paper for each professor. The website also offers hybrid options to find professors based on keywords.
 - [SIGMACV](https://sigmacv.org): A free, open-source tool that auto-builds your academic CV from ORCID and OpenAlex — curate it and export to PDF, Word, LaTeX or Markdown, or publish a living public page.
 - [TALK INVITATIONS](https://www.chjh.nl/what-to-do-with-that-invitation/): Have you been invited to speak somewhere? Here are some questions you might (and should) ask beforehand.
+- [VISITING RESEARCH HOST LABS](https://labweave.co/labs/join/visiting): Free matcher and CC BY 4.0 dataset (also on [GitHub](https://github.com/founden-bot/visiting-research-host-labs-2027) and [Zenodo](https://doi.org/10.5281/zenodo.25819480)) for PhD and Master's students who already have home funding (Erasmus+, DAAD, Fulbright, national grants) and need a host lab in the US or Europe: compares verified host fees, monthly funding floors, self-funding rules, and visa lead times across 16 pathways linked to 898 research groups.
 - [VITAE](https://purplelink.llc/vitae/): A free Mac app that tracks your papers, submissions, grants, teaching and service, and builds your CV from that record. It is closed source, and an optional paid subscription adds extra tools.
 
 ### Crediting
