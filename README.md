@@ -173,6 +173,7 @@ Sorted alphabetically into sub-categories.
 ### Organization
 - [BRAINVERSE](https://github.com/ReproNim/brainverse): A neat, open-source, cross-platform tool for notetaking, experiment planning and a labbook tool.
 - [NOTION](http://notion.so/): I've said it before and I'll say it again - Notion is the best application there is to keep all your (PhD) note-taking mess in one place. If you want to save Tweets and Threads automatically to Notion, use [this](https://twitter.com/SaveToNotion/status/1462012037568073728?s=20&t=KLSbjBQ3HEL1LYlqklKRzA) tutorial.
+- [SEE THE FOREST ATLAS](https://community.obsidian.md/plugins/seetheforest-atlas): Free offline desktop Obsidian plugin that maps a PhD literature and thesis vault into an interactive constellation of research clusters, and exports a shareable academic knowledge card showing up to 5 major research themes while keeping unpublished draft and peer-review filenames completely offline.
 - [TRELLO](https://trello.com/): Trello helps you stay organized and work together with others by letting you create lists about anything you want.
 - [The Good Research Code Handbook](https://goodresearch.dev/index.html): Organize your code so that it is easy to understand and works reliably.
 
